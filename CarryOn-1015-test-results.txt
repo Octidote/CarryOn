@@ -1,0 +1,238 @@
+Carry On #1015 | Minecraft 1.21.1 | NeoForge 21.1.263 | JDK 21 | local singleplayer
+Client tick probe via KeyMapping. No packet delays or packet rewrites.
+First slot selected, then sneak + 4 on one tick. Sample after five ticks.
+Carry checks set and clear block carry data on the integrated server.
+The extended remote-player check uses a client-side RemotePlayer fixture.
+Published build 2.2.6.13 from Modrinth PV8oLZ1q. Upstream branch 1.21.1 at 9f1cf66.
+
+baseline SHA256 d4f9576b6593db9486a89d35c1d84c31ee89141d99dbae2aa470350ab53c4e09
+baseline t=-20 world ready
+baseline t=6 round=0 before=1 Shift+4
+baseline t=6 post-input=4 shift=true carrying=false
+baseline t=6 incoming slot=1 carrying=false key=true
+baseline t=11 round=0 settled=1
+baseline t=13 incoming slot=1 carrying=false key=false
+baseline t=24 round=1 before=1 Shift+4
+baseline t=24 post-input=4 shift=true carrying=false
+baseline t=24 incoming slot=1 carrying=false key=true
+baseline t=29 round=1 settled=1
+baseline t=31 incoming slot=1 carrying=false key=false
+baseline t=42 round=2 before=1 Shift+4
+baseline t=42 post-input=4 shift=true carrying=false
+baseline t=42 incoming slot=1 carrying=false key=true
+baseline t=47 round=2 settled=1
+baseline t=49 incoming slot=1 carrying=false key=false
+baseline t=60 round=3 before=1 Shift+4
+baseline t=60 post-input=4 shift=true carrying=false
+baseline t=60 incoming slot=1 carrying=false key=true
+baseline t=65 round=3 settled=1
+baseline t=67 incoming slot=1 carrying=false key=false
+baseline t=78 round=4 before=1 Shift+4
+baseline t=78 post-input=4 shift=true carrying=false
+baseline t=78 incoming slot=1 carrying=false key=true
+baseline t=83 round=4 settled=1
+baseline t=85 incoming slot=1 carrying=false key=false
+baseline t=96 round=5 before=1 Shift+4
+baseline t=96 post-input=4 shift=true carrying=false
+baseline t=96 incoming slot=1 carrying=false key=true
+baseline t=101 round=5 settled=1
+baseline t=103 incoming slot=1 carrying=false key=false
+baseline t=114 round=6 before=1 Shift+4
+baseline t=114 post-input=4 shift=true carrying=false
+baseline t=114 incoming slot=1 carrying=false key=true
+baseline t=119 round=6 settled=1
+baseline t=121 incoming slot=1 carrying=false key=false
+baseline t=132 round=7 before=1 Shift+4
+baseline t=132 post-input=4 shift=true carrying=false
+baseline t=132 incoming slot=1 carrying=false key=true
+baseline t=137 round=7 settled=1
+baseline t=139 incoming slot=1 carrying=false key=false
+baseline t=150 round=8 before=1 4 only
+baseline t=150 post-input=4 shift=false carrying=false
+baseline t=155 round=8 settled=4
+baseline t=168 round=9 before=1 4 only
+baseline t=168 post-input=4 shift=false carrying=false
+baseline t=173 round=9 settled=4
+baseline t=187 incoming slot=3 carrying=true key=false
+baseline t=195 PASS server carry slot applied slot=3
+baseline t=201 PASS slot locked while carrying slot=3
+baseline t=206 incoming slot=3 carrying=false key=false
+baseline t=214 PASS carry cleared slot=3
+baseline t=221 PASS slot unlocked slot=8
+baseline t=227 SUMMARY kept=0/8 snapped=8/8 numberOnly=2/2 carryChecks=4/4
+
+upstream SHA256 2c83145c04f726a824f9c605e23000ebb92981473016aa3119317e3f10f53541
+upstream t=-20 world ready
+upstream t=6 round=0 before=1 Shift+4
+upstream t=6 post-input=4 shift=true carrying=false
+upstream t=6 incoming slot=1 carrying=false key=true
+upstream t=11 round=0 settled=1
+upstream t=13 incoming slot=1 carrying=false key=false
+upstream t=24 round=1 before=1 Shift+4
+upstream t=24 post-input=4 shift=true carrying=false
+upstream t=24 incoming slot=1 carrying=false key=true
+upstream t=29 round=1 settled=1
+upstream t=31 incoming slot=1 carrying=false key=false
+upstream t=42 round=2 before=1 Shift+4
+upstream t=42 post-input=4 shift=true carrying=false
+upstream t=42 incoming slot=1 carrying=false key=true
+upstream t=47 round=2 settled=1
+upstream t=49 incoming slot=1 carrying=false key=false
+upstream t=60 round=3 before=1 Shift+4
+upstream t=60 post-input=4 shift=true carrying=false
+upstream t=60 incoming slot=1 carrying=false key=true
+upstream t=65 round=3 settled=1
+upstream t=67 incoming slot=1 carrying=false key=false
+upstream t=78 round=4 before=1 Shift+4
+upstream t=78 post-input=4 shift=true carrying=false
+upstream t=78 incoming slot=1 carrying=false key=true
+upstream t=83 round=4 settled=1
+upstream t=85 incoming slot=1 carrying=false key=false
+upstream t=96 round=5 before=1 Shift+4
+upstream t=96 post-input=4 shift=true carrying=false
+upstream t=96 incoming slot=1 carrying=false key=true
+upstream t=101 round=5 settled=1
+upstream t=103 incoming slot=1 carrying=false key=false
+upstream t=114 round=6 before=1 Shift+4
+upstream t=114 post-input=4 shift=true carrying=false
+upstream t=114 incoming slot=1 carrying=false key=true
+upstream t=119 round=6 settled=1
+upstream t=121 incoming slot=1 carrying=false key=false
+upstream t=132 round=7 before=1 Shift+4
+upstream t=132 post-input=4 shift=true carrying=false
+upstream t=132 incoming slot=1 carrying=false key=true
+upstream t=137 round=7 settled=1
+upstream t=139 incoming slot=1 carrying=false key=false
+upstream t=150 round=8 before=1 4 only
+upstream t=150 post-input=4 shift=false carrying=false
+upstream t=155 round=8 settled=4
+upstream t=168 round=9 before=1 4 only
+upstream t=168 post-input=4 shift=false carrying=false
+upstream t=173 round=9 settled=4
+upstream t=187 incoming slot=3 carrying=true key=false
+upstream t=195 PASS server carry slot applied slot=3
+upstream t=201 PASS slot locked while carrying slot=3
+upstream t=206 incoming slot=3 carrying=false key=false
+upstream t=214 PASS carry cleared slot=3
+upstream t=221 PASS slot unlocked slot=8
+upstream t=227 SUMMARY kept=0/8 snapped=8/8 numberOnly=2/2 carryChecks=4/4
+
+fixed SHA256 247fa969efaa6f5158f233ff5bee98f39522d6d8c88e902e91d40b8bfbf3f908
+fixed t=-20 world ready
+fixed t=6 round=0 before=1 Shift+4
+fixed t=6 post-input=4 shift=true carrying=false
+fixed t=6 incoming slot=1 carrying=false key=true
+fixed t=11 round=0 settled=4
+fixed t=13 incoming slot=4 carrying=false key=false
+fixed t=24 round=1 before=1 Shift+4
+fixed t=24 post-input=4 shift=true carrying=false
+fixed t=24 incoming slot=1 carrying=false key=true
+fixed t=29 round=1 settled=4
+fixed t=31 incoming slot=4 carrying=false key=false
+fixed t=42 round=2 before=1 Shift+4
+fixed t=42 post-input=4 shift=true carrying=false
+fixed t=42 incoming slot=1 carrying=false key=true
+fixed t=47 round=2 settled=4
+fixed t=49 incoming slot=4 carrying=false key=false
+fixed t=60 round=3 before=1 Shift+4
+fixed t=60 post-input=4 shift=true carrying=false
+fixed t=60 incoming slot=1 carrying=false key=true
+fixed t=65 round=3 settled=4
+fixed t=67 incoming slot=4 carrying=false key=false
+fixed t=78 round=4 before=1 Shift+4
+fixed t=78 post-input=4 shift=true carrying=false
+fixed t=78 incoming slot=1 carrying=false key=true
+fixed t=83 round=4 settled=4
+fixed t=85 incoming slot=4 carrying=false key=false
+fixed t=96 round=5 before=1 Shift+4
+fixed t=96 post-input=4 shift=true carrying=false
+fixed t=96 incoming slot=1 carrying=false key=true
+fixed t=101 round=5 settled=4
+fixed t=103 incoming slot=4 carrying=false key=false
+fixed t=114 round=6 before=1 Shift+4
+fixed t=114 post-input=4 shift=true carrying=false
+fixed t=114 incoming slot=1 carrying=false key=true
+fixed t=119 round=6 settled=4
+fixed t=121 incoming slot=4 carrying=false key=false
+fixed t=132 round=7 before=1 Shift+4
+fixed t=132 post-input=4 shift=true carrying=false
+fixed t=132 incoming slot=1 carrying=false key=true
+fixed t=137 round=7 settled=4
+fixed t=139 incoming slot=4 carrying=false key=false
+fixed t=150 round=8 before=1 4 only
+fixed t=150 post-input=4 shift=false carrying=false
+fixed t=155 round=8 settled=4
+fixed t=168 round=9 before=1 4 only
+fixed t=168 post-input=4 shift=false carrying=false
+fixed t=173 round=9 settled=4
+fixed t=187 incoming slot=3 carrying=true key=false
+fixed t=195 PASS server carry slot applied slot=3
+fixed t=201 PASS slot locked while carrying slot=3
+fixed t=206 incoming slot=3 carrying=false key=false
+fixed t=214 PASS carry cleared slot=3
+fixed t=221 PASS slot unlocked slot=8
+fixed t=227 SUMMARY kept=8/8 snapped=0/8 numberOnly=2/2 carryChecks=4/4
+
+extended SHA256 247fa969efaa6f5158f233ff5bee98f39522d6d8c88e902e91d40b8bfbf3f908
+extended t=-20 world ready
+extended t=6 round=0 before=1 Shift+4
+extended t=6 post-input=4 shift=true carrying=false
+extended t=6 incoming slot=1 carrying=false key=true
+extended t=11 round=0 settled=4
+extended t=13 incoming slot=4 carrying=false key=false
+extended t=24 round=1 before=1 Shift+4
+extended t=24 post-input=4 shift=true carrying=false
+extended t=24 incoming slot=1 carrying=false key=true
+extended t=29 round=1 settled=4
+extended t=31 incoming slot=4 carrying=false key=false
+extended t=42 round=2 before=1 Shift+4
+extended t=42 post-input=4 shift=true carrying=false
+extended t=42 incoming slot=1 carrying=false key=true
+extended t=47 round=2 settled=4
+extended t=49 incoming slot=4 carrying=false key=false
+extended t=60 round=3 before=1 Shift+4
+extended t=60 post-input=4 shift=true carrying=false
+extended t=60 incoming slot=1 carrying=false key=true
+extended t=65 round=3 settled=4
+extended t=67 incoming slot=4 carrying=false key=false
+extended t=78 round=4 before=1 Shift+4
+extended t=78 post-input=4 shift=true carrying=false
+extended t=78 incoming slot=1 carrying=false key=true
+extended t=83 round=4 settled=4
+extended t=85 incoming slot=4 carrying=false key=false
+extended t=96 round=5 before=1 Shift+4
+extended t=96 post-input=4 shift=true carrying=false
+extended t=96 incoming slot=1 carrying=false key=true
+extended t=101 round=5 settled=4
+extended t=103 incoming slot=4 carrying=false key=false
+extended t=114 round=6 before=1 Shift+4
+extended t=114 post-input=4 shift=true carrying=false
+extended t=114 incoming slot=1 carrying=false key=true
+extended t=119 round=6 settled=4
+extended t=121 incoming slot=4 carrying=false key=false
+extended t=132 round=7 before=1 Shift+4
+extended t=132 post-input=4 shift=true carrying=false
+extended t=132 incoming slot=1 carrying=false key=true
+extended t=137 round=7 settled=4
+extended t=139 incoming slot=4 carrying=false key=false
+extended t=150 round=8 before=1 4 only
+extended t=150 post-input=4 shift=false carrying=false
+extended t=155 round=8 settled=4
+extended t=168 round=9 before=1 4 only
+extended t=168 post-input=4 shift=false carrying=false
+extended t=173 round=9 settled=4
+extended t=187 incoming slot=3 carrying=true key=false
+extended t=195 PASS server carry slot applied slot=3
+extended t=201 PASS slot locked while carrying slot=3
+extended t=206 incoming slot=3 carrying=false key=false
+extended t=214 PASS carry cleared slot=3
+extended t=221 PASS slot unlocked slot=8
+extended t=227 SUMMARY kept=8/8 snapped=0/8 numberOnly=2/2 carryChecks=4/4
+extended t=227 incoming slot=8 carrying=false key=true
+extended t=234 PASS key state propagated slot=8
+extended t=234 incoming slot=8 carrying=false key=false
+extended t=242 PASS Shift release + 2 slot=2
+extended t=242 PASS remote slot 6 and key only slot=2
+extended t=242 PASS stale local slot ignored, key state applied slot=2
+extended t=242 EXTENDED checks=8/8
+extended t=242 incoming slot=2 carrying=false key=false
